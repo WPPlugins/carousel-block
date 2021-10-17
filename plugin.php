@@ -4,7 +4,7 @@
  * Plugin URI: https://wordpress.org/plugins/carousel-block
  * Description: A responsive and customizable carousel block for Gutenberg.
  * Author URI: http://virgiliudiaconu.com/
- * Version: 1.0.2
+ * Version: 1.0.3
  * License: GPL2+
  * License URI: https://www.gnu.org/licenses/gpl-2.0.txt
  *

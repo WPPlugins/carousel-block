@@ -3,7 +3,7 @@ Contributors: virgildia
 Donate link: http://virgiliudiaconu.com/
 Tags: gutenberg, carousel, slide, slideshow, block
 Requires at least: 4.9.5
-Tested up to: 5.7.2
+Tested up to: 5.8
 Requires PHP: 5.6+
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -28,6 +28,9 @@ A responsive carousel slider for the Gutenberg editor.
  - Slide padding
  - Prev/next arrows
  - Dots navigation
+ - Autoplay
+ - Autoplay speed
+ - Infinite slide looping
  - Responsive settings: slides to show at given screen size
 
 == Requirements ==
@@ -44,7 +47,8 @@ Click the Carousel Block (the container nesting all the slides) to show the bloc
 
 1. Carousel
 2. Carousel Slides 
-2. Carousel Settings
+3. Carousel Settings
+4. Carousel Slider Preview
 
 == Frequently Asked Questions ==
 
@@ -73,4 +77,7 @@ Fixed lodash issue.
 
 = 1.0.2 =
 Updates for latest WP Gutenberg version. Fixed editor CSS. 
+
+= 1.0.3 =
+Added options for autoplay, autoplay speed, and infinite slide looping.
 
