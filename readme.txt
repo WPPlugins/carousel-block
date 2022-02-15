@@ -39,7 +39,7 @@ PHP 5.6+ is recommended, WordPress 5.8+, with Gutenberg active.
 
 == Documentation ==
 
-Select the Carousel Slider block from the Design category. Click the + button located at the end of the carousel to add slides. Any any blocks to the slides. Use the horizontal scrollbar to preview slides in the editor.
+Select the Carousel Slider block from the Design category. Click the + button located at the end of the carousel to add slides. Add any block within the slides. Use the horizontal scrollbar to preview the slides in the editor.
 
 You can reorder the slides by using the left and right arrow buttons in the toolbar.
 
@@ -100,3 +100,6 @@ Improved UI experience by using inner blocks controls. Added RTL option. Removed
 = 1.0.5 =
 Added block.json. Improved carousel block layout in the editor. Updated slide block icon. Tested for WordPress 5.9.
 
+= 1.0.6 =
+Eliminated slide block margins CSS issue
+Changed add slide button style
