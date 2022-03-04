@@ -61,6 +61,10 @@
 	  "responsiveSlides": {
 	    "type": "number",
 	    "default": 1
+	  },
+		"responsiveSlidesToScroll": {
+	    "type": "number",
+	    "default": 1
 	  }
 	},
 	"supports": {

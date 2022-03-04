@@ -30,7 +30,7 @@ A responsive carousel slider for the Gutenberg editor.
  - Dots navigation
  - Infinite loop sliding
  - Autoplay
- - Responsive settings: slides to show at given screen size
+ - Responsive settings: slides to show and scroll at given screen size
  - RTL
 
 == Requirements ==
@@ -101,5 +101,8 @@ Improved UI experience by using inner blocks controls. Added RTL option. Removed
 Added block.json. Improved carousel block layout in the editor. Updated slide block icon. Tested for WordPress 5.9.
 
 = 1.0.6 =
-Eliminated slide block margins CSS issue
-Changed add slide button style
+Eliminated block margin CSS issue in slides
+Changed the style of the "Add slide" button
+
+= 1.0.7 =
+Added responsive setting for slides to scroll at a time
