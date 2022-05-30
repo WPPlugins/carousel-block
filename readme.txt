@@ -3,7 +3,7 @@ Contributors: virgildia
 Donate link: http://virgiliudiaconu.com/
 Tags: gutenberg, carousel, slide, slideshow, slider, block
 Requires at least: 5.8
-Tested up to: 5.9
+Tested up to: 6.0
 Requires PHP: 5.6+
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -15,8 +15,8 @@ A responsive carousel slider for the Gutenberg editor.
 
 = Features =
 
- - Add as many slides as you want
- - Add any blocks to the slides
+ - Add unlimited slides
+ - Add any blocks in the slides
  - Preview the carousel in the editor
  - Responsive and touch enabled
 
@@ -92,17 +92,20 @@ Fixed lodash issue.
 Updates for latest WP Gutenberg version. Fixed editor CSS. 
 
 = 1.0.3 =
-Added autoplay settings
+Added autoplay settings.
 
 = 1.0.4 =
-Improved UI experience by using inner blocks controls. Added RTL option. Removed padding option. Updated since slide icon.
+Improved UI experience by using inner blocks controls. Added RTL option. Removed padding option. Updated slide block icon.
 
 = 1.0.5 =
 Added block.json. Improved carousel block layout in the editor. Updated slide block icon. Tested for WordPress 5.9.
 
 = 1.0.6 =
-Eliminated block margin CSS issue in slides
-Changed the style of the "Add slide" button
+Eliminated block margin CSS issue in slides.
+Changed the style of the "Add slide" button.
 
 = 1.0.7 =
-Added responsive setting for slides to scroll at a time
+Added responsive setting for slides to scroll at a time.
+
+= 1.0.8 =
+Small CSS improvements in the editor. Updated slick CSS stylesheet handle. Tested on WordPress 6.0.

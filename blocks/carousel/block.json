@@ -4,7 +4,7 @@
 	"name": "cb/carousel",
 	"title": "Carousel Slider",
 	"category": "design",
-	"description": "Display a carousel. Add any blocks to the slides.",
+	"description": "Display a carousel with any blocks in the slides.",
 	"version": "1.0.0",
 	"keywords": [  "slide", "carousel", "slider", "slideshow" ],
 	"textdomain": "carousel-block",

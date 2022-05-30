@@ -42,7 +42,7 @@ add_action( 'enqueue_block_editor_assets', 'carousel_block_editor_assets' );
 function carousel_block_assets() {
 	if ( ! is_admin() ) {
 		wp_enqueue_style(
-			'slick',
+			'carousel-block-slick',
 			plugins_url( '/dist/assets/vendor/slick/slick.min.css', __FILE__ ),
 			[],
 			filemtime( CB_PLUGIN_DIR . '/dist/assets/vendor/slick/slick.min.css' ),
