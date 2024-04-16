@@ -1,11 +1,11 @@
-=== Carousel Slider Block ===
+=== Carousel Slider Block for Gutenberg ===
 Contributors: virgildia
 Donate link: http://virgiliudiaconu.com/
 Tags: carousel, slide, gutenberg, slideshow, slider
 Requires at least: 6.1
 Tested up to: 6.5.2
 Requires PHP: 7.0
-Stable tag: 1.0.11
+Stable tag: 1.0.12
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
