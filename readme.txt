@@ -5,7 +5,7 @@ Tags: carousel, slide, gutenberg, slideshow, slider
 Requires at least: 6.1
 Tested up to: 6.5.2
 Requires PHP: 7.0
-Stable tag: 1.0.12
+Stable tag: 1.0.13
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -120,3 +120,9 @@ Fixed lodash error with latest WordPress 6.4 update.
 = 1.0.11 =
 Fixed layout issue in rows.
 Code refactoring.
+
+= 1.0.12 =
+Added tag dependency
+
+= 1.0.13 = 
+Reverted Slick init to working solution - outside the WP block build process
