@@ -1,11 +1,11 @@
 === Carousel Slider Block for Gutenberg ===
 Contributors: virgildia
 Donate link: http://virgiliudiaconu.com/
-Tags: carousel, slide, gutenberg, slideshow, slider
+Tags: carousel, slide, gutenberg, slideshow, block
 Requires at least: 6.1
 Tested up to: 6.5.2
 Requires PHP: 7.0
-Stable tag: 1.0.13
+Stable tag: 1.0.14
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -122,7 +122,10 @@ Fixed layout issue in rows.
 Code refactoring.
 
 = 1.0.12 =
-Added tag dependency
+Added tag dependency.
 
 = 1.0.13 = 
-Reverted Slick init to working solution - outside the WP block build process
+Reverted Slick init to working solution - outside the WP block build process.
+
+= 1.0.14 = 
+Update CSS for image block centering. 
