@@ -3,5 +3,5 @@
  * Version: 1.0.0
  */
 (function ($) {
-  $('.wp-block-cb-carousel').slick();
+    $('.wp-block-cb-carousel').slick();
 })(jQuery);
