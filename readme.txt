@@ -5,7 +5,7 @@ Tags: carousel, slide, gutenberg, swiper
 Requires at least: 6.1
 Tested up to: 6.8
 Requires PHP: 7.0
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -56,9 +56,9 @@ Carousel Slider v2 now uses Swiper.js instead of Slick. It's more modern, better
 
 = Upgrading from Legacy Carousel =
 
-- Existing legacy (v1) Carousel Slider blocks will still work. You can disable them in the admin settings under **Settings → Carousel Slider**.
-- To upgrade, click on a legacy Carousel Slider block in the editor. Then, in the block's toolbar (the floating bar that appears above the block), click the **block icon (first button on the left)**. From the dropdown, choose **"Transform to Carousel Slider v2"**. Your existing carousel settings will be preserved, but note that the design and HTML markup will change.
-- Legacy styles will not apply to v2. You may need to adjust custom styles. 
+- Existing legacy (v1) Carousel Slider blocks will still work. You can re-enable them in the admin settings under **Settings → Carousel Slider**.
+- To upgrade, click on a legacy Carousel Slider block in the editor. In the block's toolbar (the floating bar that appears above the block), click the **block icon (first button on the left)**. From the dropdown, choose **"Transform to Carousel Slider v2"**. Your existing carousel settings will be preserved, but note that the design and HTML markup will change.
+- Legacy styles will not apply to v2. You may need to adjust custom CSS. 
 
 **Optional: Re-enable Legacy Blocks**
 
@@ -186,3 +186,7 @@ Fix slider init.
 - Introduced Carousel Slider v2 built on Swiper.js
 - Legacy blocks are still supported but can be upgraded to v2 via block transforms
 - Added settings to hide legacy blocks and legacy upgrade notices
+
+= 2.0.1 =
+- Changed legacy block setting to "Show legacy blocks", disabled by default.
+- CSS update for pagination margin.
