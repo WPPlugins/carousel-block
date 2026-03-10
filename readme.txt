@@ -3,18 +3,18 @@ Contributors: virgildia
 Donate link: http://virgiliudiaconu.com/
 Tags: carousel, slide, gutenberg, swiper
 Requires at least: 6.1
-Tested up to: 6.8
+Tested up to: 6.8.3
 Requires PHP: 7.0
-Stable tag: 2.0.5
+Stable tag: 2.0.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 
 == Description ==
 
-A responsive carousel slider for the Gutenberg block editor that lets you add any blocks to your slides.
+A responsive modern carousel slider for the Gutenberg block editor that lets you add any blocks to your slides.
 
-🚀 **Carousel Slider Version 2 is here!** Now powered by **Swiper.js** for a smoother, faster, and more modern experience. See below for update instructions.
+🚀 **Carousel Slider Version 2 is here!** Now powered by **Swiper.js** for a smoother, faster, and more modern experience.
 
 = Features =
 
@@ -70,29 +70,55 @@ You can show/hide legacy blocks from the block inserter and disable v2 upgrade n
 
 Carousel Slider v2 supports custom styling via CSS variables:
 
-### Navigation  
-- `--wp--custom--carousel-block--navigation-size`: Arrow size  
+### Navigation
+- `--wp--custom--carousel-block--navigation-size`: Arrow icon size  
 - `--wp--custom--carousel-block--navigation-sides-offset`: Distance from edge  
 - `--wp--custom--carousel-block--navigation-color`: Arrow color  
-- `--wp--custom--carousel-block--navigation-alignfull-color`: Arrow color when the carousel is full width
+- `--wp--custom--carousel-block--navigation-hover-color`: Arrow hover color (falls back to `navigation-color`)  
+- `--wp--custom--carousel-block--navigation-alignfull-color`: Arrow color when carousel is full width  
 
-### Pagination (dots)  
-- `--wp--custom--carousel-block--pagination-top`: Top offset for pagination  
-- `--wp--custom--carousel-block--pagination-bullet-size`: Dot size  
-- `--wp--custom--carousel-block--pagination-bullet-color`: Dot color (inactive)  
-- `--wp--custom--carousel-block--pagination-bullet-active-color`: Dot color (active)  
-- `--wp--custom--carousel-block--pagination-bullet-opacity`: Dot opacity (inactive)  
-- `--wp--custom--carousel-block--pagination-bullet-active-opacity`: Dot opacity (active)  
-- `--wp--custom--carousel-block--pagination-bullet-horizontal-gap`: Horizontal spacing between dots  
-- `--wp--custom--carousel-block--pagination-bullet-vertical-gap`: Vertical spacing between dots  
+---
 
-### Block spacing  
-- `--wp--custom--carousel-block--image-margin-top`: Top spacing for image blocks 
-- `--wp--custom--carousel-block--image-margin-bottom`: Bottom spacing for image blocks
-- `--wp--custom--carousel-block--cover-margin-top`: Top spacing for cover blocks  
-- `--wp--custom--carousel-block--cover-margin-bottom`: Bottom spacing for cover blocks
+### Pagination (dots)
+- `--wp--custom--carousel-block--pagination-top`: Top offset  
+- `--wp--custom--carousel-block--pagination-bottom`: Bottom offset  
+- `--wp--custom--carousel-block--pagination-bullet-size`: Bullet size  
+- `--wp--custom--carousel-block--pagination-bullet-active-color`: Active bullet color  
+- `--wp--custom--carousel-block--pagination-bullet-inactive-color`: Inactive bullet color  
+- `--wp--custom--carousel-block--pagination-bullet-inactive-hover-color`: Inactive bullet hover color (falls back to `active-color` if set)  
+- `--wp--custom--carousel-block--pagination-bullet-active-opacity`: Active bullet opacity  
+- `--wp--custom--carousel-block--pagination-bullet-inactive-opacity`: Inactive bullet opacity  
+- `--wp--custom--carousel-block--pagination-bullet-inactive-hover-opacity`: Inactive bullet opacity on hover (falls back to `inactive-opacity` if not set)  
+- `--wp--custom--carousel-block--pagination-bullet-horizontal-gap`: Space between bullets (horizontal)  
+- `--wp--custom--carousel-block--pagination-bullet-vertical-gap`: Space between bullets (vertical)  
 
-Note: The CSS variables use the WordPress `--wp--custom--` prefix, allowing you to override them in your theme's theme.json for site-wide styling.
+---
+
+### Block Spacing
+- `--wp--custom--carousel-block--image-margin-top`: Top margin for image blocks  
+- `--wp--custom--carousel-block--image-margin-bottom`: Bottom margin for image blocks  
+- `--wp--custom--carousel-block--cover-margin-top`: Top margin for cover blocks  
+- `--wp--custom--carousel-block--cover-margin-bottom`: Bottom margin for cover blocks  
+
+
+### Theme JSON Support
+
+All the CSS variables can also be defined directly inside your theme's `theme.json` under the `settings.custom` key.  
+
+For example:
+
+<pre><code>{
+  "settings": {
+    "custom": {
+      "carousel-block": {
+        "navigation-size": "22px",
+        "navigation-color": "#000",
+        "pagination-bullet-active-color": "#000"
+      }
+    }
+  }
+}
+</code></pre>
 
 == Installation ==
 
@@ -123,6 +149,38 @@ Select the Carousel Slider block from the Design category.
 = How do I add a slide to WordPress? =
  
 Select the Carousel Slider block. Click the plus button to add slides to the carousel. 
+
+= How do I add an image carousel in Gutenberg? =
+
+Add the Carousel Slider block from the block inserter and upload images or create slides inside the block. Each slide can contain images, text, or other blocks.
+
+= Can I add multiple carousels on the same page? =
+
+Yes. You can add multiple Carousel Slider blocks to a page or post and each carousel will work independently.
+
+= Can I add images and text inside carousel slides? =
+
+Yes. Each slide can contain images, text, buttons, or other blocks depending on how you want to design your carousel.
+
+= Is the carousel mobile friendly? =
+
+Yes. The carousel is fully responsive and works on mobile phones, tablets, and desktop devices.
+
+= Can I use the carousel in posts and pages? =
+
+Yes. The Carousel Slider block works in both WordPress posts and pages anywhere the block editor is available.
+
+= How can I make the carousel performant in WordPress? =
+
+The Carousel Slider block uses the lightweight Swiper library for fast and smooth performance. For best results, use optimized images and enable lazy loading on any Image blocks inside slides so images load only when needed.
+
+= Why does the plugin use Swiper.js? =
+
+The Carousel Slider block uses the lightweight Swiper.js library because it provides fast, smooth, and responsive sliders. Swiper is widely used, mobile-friendly, and optimized for performance.
+
+= How do I add a slider to WordPress without coding? =
+
+Install the Carousel Slider plugin and add the Carousel Slider block to your page or post using the block editor.
 
 ---
 
@@ -204,4 +262,7 @@ Removed block.json from legacy blocks
 - Update plugin description
 
 = 2.0.5 =
-- Fix for block inserters
+Fix block insert
+
+= 2.0.6 =
+Additional CSS variables 
