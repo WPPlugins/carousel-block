@@ -5,7 +5,7 @@ Tags: carousel, slide, gutenberg, swiper
 Requires at least: 6.1
 Tested up to: 6.9.4
 Requires PHP: 7.0
-Stable tag: 2.0.7
+Stable tag: 2.0.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,8 +52,7 @@ Click the Carousel Block (the block nesting all the slides) to show the carousel
 
 = Upgrading from Legacy Carousel =
 
-See the support guide for upgrading legacy blocks to Carousel Slider Version 2:
-https://wordpress.org/support/topic/how-to-update-to-carousel-slider-block-version-2/
+See the [support topic](https://wordpress.org/support/topic/how-to-update-to-carousel-slider-block-version-2/) for upgrading legacy blocks to Carousel Slider Version 2.
 
 = Customizing v2 Styles =
 
@@ -183,10 +182,12 @@ Install the Carousel Slider plugin and add the Carousel Slider block to your pag
 
 == Changelog ==
 
-= 2.0.7 =
-- Added pauseOnMouseEnter and disableOnInteraction to autoplay settings
+= 2.0.8 =
 - Simplified the labels in the editor panel
 - Removed "v2" from block titles and added "v1" to legacy blocks
+
+= 2.0.7 =
+- Added pauseOnMouseEnter and disableOnInteraction to autoplay settings
 - Exposed frontend carousel init() and update() APIs for tabs, accordions, and other hidden UI.
 
 = 2.0.6 =
