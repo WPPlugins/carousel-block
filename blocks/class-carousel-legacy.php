@@ -185,9 +185,6 @@ class Carousel_Legacy {
             true
         );
     
-        // Pass plugin settings to JS.
-        $options = get_option( 'cb_carousel_settings', [] );
-    
         wp_localize_script( 'cb-legacy-warning', 'cbLegacySettings', [
             'hideLegacyNotice' => (bool) Settings_Utils::get_setting( 'hide_legacy_notice', false ),
         ] );

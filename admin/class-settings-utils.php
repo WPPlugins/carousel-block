@@ -8,7 +8,6 @@ namespace CarouselSliderBlock\Admin;
  * Utility functions for working with plugin settings.
  */
 class Settings_Utils {
-
     /**
      * Get a specific setting value with filters applied.
      *
